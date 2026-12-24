@@ -1,0 +1,19 @@
+/*! Betta · Tailwind CSS theme · Motionmart · © 2026 Motionmart. MIT License. */
+/* Tailwind CSS v4. Import this file once, after Tailwind, in your global CSS:
+ *   @import "tailwindcss";
+ *   @import "./betta.css";
+ * The pack colours become Tailwind colours (bg-betta-accent, text-betta-ink, border-betta-accent/40 ...),
+ * and changing them here recolours every Betta component as well.
+ * Tailwind CSS v3: keep only the :root block with the hex values, and add
+ *   colors: { 'betta-accent': 'var(--betta-accent)', 'betta-ink': 'var(--betta-ink)' } to theme.extend in tailwind.config. */
+@theme {
+  --color-betta-accent: #1159d6;
+  --color-betta-ink: #ffffff;
+}
+
+@layer base {
+  :root {
+    --betta-accent: var(--color-betta-accent);
+    --betta-ink: var(--color-betta-ink);
+  }
+}
