@@ -1,7 +1,7 @@
 /*!
  * Fin Avatar · Motionmart · Betta pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * An avatar generator made of bettas: every name gets its own fish in a round porthole of water, with a tail shape
  * (veil, half moon, crown or short plakat) and a pattern (solid, marble, butterfly or dragon scale) seeded from the

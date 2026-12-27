@@ -1,7 +1,7 @@
 /*!
  * Bubble Badge · Motionmart · Betta pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A notification badge made of a betta's bubble nest: for each new notification the fish rises under the floating
  * leaf and blows one more bubble into its nest, and the count goes up; open it and the nest bubbles pop one by one.

@@ -1,4 +1,4 @@
-/*! Bubble Badge · Motionmart · Betta pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Bubble Badge · Motionmart · Betta pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createBubbleBadge, type BubbleBadge as Api, type BubbleBadgeOptions } from './bubble-badge';
 

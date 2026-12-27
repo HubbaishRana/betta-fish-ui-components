@@ -1,4 +1,4 @@
-/*! Bowl Progress · Motionmart · Betta pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Bowl Progress · Motionmart · Betta pack · © 2026 Motionmart. MIT License. */
 'use client';
 
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';

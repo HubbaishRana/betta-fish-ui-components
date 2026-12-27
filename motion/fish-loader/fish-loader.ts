@@ -1,7 +1,7 @@
 /*!
  * Fish Loader · Motionmart · Betta pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A loading animation made of a betta doing laps of its bowl: it swims a slow oval round the plant, turning at each
  * end so you see it side-on and head-on, its long fins trailing and rippling behind it and bubbles rising from the

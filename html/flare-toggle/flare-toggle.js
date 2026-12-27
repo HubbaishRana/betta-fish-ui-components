@@ -1,7 +1,7 @@
 /*!
  * Flare Toggle · Motionmart · Betta pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A switch made of a betta in a glass bowl: switch it on and the fish turns to face you side-on and flares, every
  * long fin spreading wide and the dark gill beard showing; switch it off and the fins fold and drape and it drifts

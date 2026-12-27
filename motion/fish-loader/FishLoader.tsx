@@ -1,4 +1,4 @@
-/*! Fish Loader · Motionmart · Betta pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Fish Loader · Motionmart · Betta pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createFishLoader, type FishLoader as Api, type FishLoaderOptions } from './fish-loader';
 

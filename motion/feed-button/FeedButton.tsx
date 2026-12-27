@@ -1,4 +1,4 @@
-/*! Feed Button · Motionmart · Betta pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Feed Button · Motionmart · Betta pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createFeedButton, type FeedButton as Api, type FeedButtonOptions } from './feed-button';
 

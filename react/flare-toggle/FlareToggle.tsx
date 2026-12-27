@@ -1,4 +1,4 @@
-/*! Flare Toggle · Motionmart · Betta pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Flare Toggle · Motionmart · Betta pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createFlareToggle, type FlareToggle as Api, type FlareToggleOptions } from './flare-toggle';
 

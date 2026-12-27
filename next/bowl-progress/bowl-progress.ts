@@ -1,7 +1,7 @@
 /*!
  * Bowl Progress · Motionmart · Betta pack
- * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
- * Redistribution or resale as components, templates or UI kits is not permitted.
+ * © 2026 Motionmart. MIT License: free to use, change and share, keeping this notice.
+ * Full text: https://motionmart.store/license#free
  *
  * A progress bar made of a fish bowl being filled: water pours in from above, the level climbs the curved glass with
  * bubbles churning under the stream and the plant lifting as it is covered, and at 100 the betta is tipped in with a

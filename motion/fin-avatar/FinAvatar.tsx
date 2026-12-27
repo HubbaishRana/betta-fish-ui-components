@@ -1,4 +1,4 @@
-/*! Fin Avatar · Motionmart · Betta pack · © 2026 Motionmart. No resale or redistribution. */
+/*! Fin Avatar · Motionmart · Betta pack · © 2026 Motionmart. MIT License. */
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { accentStyle, createFinAvatar, type FinAvatar as Api, type FinAvatarOptions } from './fin-avatar';
 
